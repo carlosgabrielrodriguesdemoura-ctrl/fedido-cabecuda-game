@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Fedido & Cabeçuda - Quest For Valentine's Day</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="game-container">
+
+    <div class="header">
+
+        <h1>❤️ FEDIDO & CABEÇUDA ❤️</h1>
+
+        <h2>QUEST FOR VALENTINE'S DAY</h2>
+
+    </div>
+
+    <div id="startScreen">
+
+        <p>
+            Tudo começou quando Carlos chamou Duda para jogar LoL no trabalho...
+        </p>
+
+        <p>
+            Agora Fedido precisa sobreviver aos desafios do relacionamento
+            para chegar ao lendário encontro no Cone Club.
+        </p>
+
+        <button onclick="startGame()">
+            INICIAR AVENTURA
+        </button>
+
+    </div>
+
+    <div id="gameScreen" style="display:none;">
+
+        <div class="stats">
+
+            <div class="stat">
+                ❤️ Amor:
+                <span id="amor">50</span>
+            </div>
+
+            <div class="stat">
+                🌸 Felicidade:
+                <span id="felicidade">50</span>
+            </div>
+
+            <div class="stat">
+                ⚡ Energia:
+                <span id="energia">100</span>
+            </div>
+
+            <div class="stat">
+                🏆 Fase:
+                <span id="fase">1</span>
+            </div>
+
+        </div>
+
+        <div class="event-box">
+
+            <h3 id="eventTitle">
+                Bem-vindo
+            </h3>
+
+            <p id="eventText">
+                Clique em continuar para começar.
+            </p>
+
+        </div>
+
+        <div class="choices">
+
+            <button id="choiceA" onclick="chooseA()">
+                Opção A
+            </button>
+
+            <button id="choiceB" onclick="chooseB()">
+                Opção B
+            </button>
+
+        </div>
+
+    </div>
+
+    <div id="endScreen" style="display:none;">
+
+        <h2 id="endingTitle"></h2>
+
+        <p id="endingText"></p>
+
+        <button onclick="location.reload()">
+            JOGAR NOVAMENTE
+        </button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
